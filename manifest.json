@@ -1,0 +1,13 @@
+{
+  "name": "My Wellness",
+  "short_name": "My Wellness",
+  "description": "Your personal daily workout and wellness tracker.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8f3f0",
+  "theme_color": "#f5ede9",
+  "icons": [
+    {"src": "./icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}
+  ]
+}
